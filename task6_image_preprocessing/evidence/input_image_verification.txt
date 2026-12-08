@@ -1,0 +1,14 @@
+========== ORIGINAL IMAGE PROPERTIES ==========
+Filename: Computer_Mouse.jpg
+Format: JPEG
+Width: 800
+Height: 701
+Resolution: 800 x 701
+Colour mode: RGB
+Channels: 3
+Channel names: ('R', 'G', 'B')
+Aspect ratio: 1.1412
+File size (bytes): 361303
+File size (KB): 352.83
+Image integrity: PASS
+Image decoding: PASS

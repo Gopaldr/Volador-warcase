@@ -1,0 +1,14 @@
+========== COLOUR CONVERSION COMPILATION ==========
+Compilation exit status: 0
+========== PROGRAM EXECUTION ==========
+========== COLOUR PROPERTIES ==========
+BGR channels: 3
+RGB channels: 3
+Grayscale channels: 1
+
+========== ROUND-TRIP CHECK ==========
+Maximum pixel difference: 0
+Grayscale resolution: 800 x 701
+Grayscale verification: PASS
+Final verification: PASS
+Execution exit status: 0

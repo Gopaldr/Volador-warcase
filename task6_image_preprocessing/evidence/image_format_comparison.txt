@@ -1,0 +1,54 @@
+========== FORMAT COMPARISON COMPILATION ==========
+Compilation exit status: 0
+========== PROGRAM EXECUTION ==========
+========== ORIGINAL IMAGE ==========
+Width: 800
+Height: 701
+Channels: 3
+Bits per channel: 8
+Original size (bytes): 361303
+Image loading: PASS
+
+========== .jpg ==========
+File size (bytes): 181823
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 17
+Pixel equality: NO
+Format verification: PASS
+
+========== .png ==========
+File size (bytes): 887886
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== .webp ==========
+File size (bytes): 638422
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== .bmp ==========
+File size (bytes): 1682454
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== .tiff ==========
+File size (bytes): 945784
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== FINAL RESULT ==========
+Failed formats: 0
+Execution exit status: 0

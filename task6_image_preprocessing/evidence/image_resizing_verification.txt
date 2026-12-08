@@ -1,0 +1,38 @@
+========== RESIZING COMPILATION ==========
+Compilation exit status: 0
+========== PROGRAM EXECUTION ==========
+========== ORIGINAL IMAGE ==========
+Resolution: 800 x 701
+Aspect ratio: 1.1412
+Total pixels: 560800
+
+========== FIXED RESIZING ==========
+Width: 400
+Height: 400
+Channels: 3
+Aspect ratio: 1.0000
+Total pixels: 160000
+File size (bytes): 252598
+Output verification: PASS
+
+========== PROPORTIONAL RESIZING ==========
+Width: 400
+Height: 351
+Channels: 3
+Aspect ratio: 1.1396
+Total pixels: 140400
+File size (bytes): 219450
+Output verification: PASS
+
+========== THUMBNAIL RESIZING ==========
+Width: 200
+Height: 175
+Channels: 3
+Aspect ratio: 1.1429
+Total pixels: 35000
+File size (bytes): 52812
+Output verification: PASS
+
+========== FINAL RESULT ==========
+Failed outputs: 0
+Execution exit status: 0

@@ -1,0 +1,26 @@
+========== NORMALIZATION COMPILATION ==========
+Compilation exit status: 0
+========== PROGRAM EXECUTION ==========
+========== ORIGINAL IMAGE ==========
+Resolution: 800 x 701
+Channels: 1
+Minimum pixel value: 0.000000
+Maximum pixel value: 255.000000
+Bits per channel: 8
+
+========== NORMALIZED IMAGE ==========
+Resolution: 800 x 701
+Minimum pixel value: 0.000000
+Maximum pixel value: 1.000000
+Bits per channel: 32
+Normalized range verification: PASS
+
+========== SAMPLE PIXEL ==========
+Original pixel: 160
+Normalized pixel: 0.627451
+
+========== RESTORATION CHECK ==========
+Maximum pixel difference: 0.000000
+Output verification: PASS
+Final verification: PASS
+Execution exit status: 0

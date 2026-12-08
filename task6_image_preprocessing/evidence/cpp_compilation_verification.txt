@@ -1,0 +1,9 @@
+========== C++ COMPILATION ==========
+Compilation exit status: 0
+========== LINKED LIBRARIES ==========
+	libopencv_core.so.4.5d => /lib/x86_64-linux-gnu/libopencv_core.so.4.5d (0x00007295fea00000)
+========== PROGRAM EXECUTION ==========
+C++ compiler verification: PASS
+OpenCV C++ version: 4.5.4
+C++ environment verification: PASS
+Execution exit status: 0

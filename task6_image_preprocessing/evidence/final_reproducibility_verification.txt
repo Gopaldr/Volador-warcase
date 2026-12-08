@@ -1,0 +1,140 @@
+========== REPRODUCIBILITY VERIFICATION ==========
+
+========== cpp_environment_check ==========
+C++ compiler verification: PASS
+OpenCV C++ version: 4.5.4
+C++ environment verification: PASS
+cpp_environment_check: PASS
+
+========== image_format_comparison ==========
+========== ORIGINAL IMAGE ==========
+Width: 800
+Height: 701
+Channels: 3
+Bits per channel: 8
+Original size (bytes): 361303
+Image loading: PASS
+
+========== .jpg ==========
+File size (bytes): 181823
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 17
+Pixel equality: NO
+Format verification: PASS
+
+========== .png ==========
+File size (bytes): 887886
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== .webp ==========
+File size (bytes): 638422
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== .bmp ==========
+File size (bytes): 1682454
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== .tiff ==========
+File size (bytes): 945784
+Resolution: 800 x 701
+Channels: 3
+Maximum pixel difference: 0
+Pixel equality: YES
+Format verification: PASS
+
+========== FINAL RESULT ==========
+Failed formats: 0
+image_format_comparison: PASS
+
+========== image_resizing ==========
+========== ORIGINAL IMAGE ==========
+Resolution: 800 x 701
+Aspect ratio: 1.1412
+Total pixels: 560800
+
+========== FIXED RESIZING ==========
+Width: 400
+Height: 400
+Channels: 3
+Aspect ratio: 1.0000
+Total pixels: 160000
+File size (bytes): 252598
+Output verification: PASS
+
+========== PROPORTIONAL RESIZING ==========
+Width: 400
+Height: 351
+Channels: 3
+Aspect ratio: 1.1396
+Total pixels: 140400
+File size (bytes): 219450
+Output verification: PASS
+
+========== THUMBNAIL RESIZING ==========
+Width: 200
+Height: 175
+Channels: 3
+Aspect ratio: 1.1429
+Total pixels: 35000
+File size (bytes): 52812
+Output verification: PASS
+
+========== FINAL RESULT ==========
+Failed outputs: 0
+image_resizing: PASS
+
+========== image_colour_conversion ==========
+========== COLOUR PROPERTIES ==========
+BGR channels: 3
+RGB channels: 3
+Grayscale channels: 1
+
+========== ROUND-TRIP CHECK ==========
+Maximum pixel difference: 0
+Grayscale resolution: 800 x 701
+Grayscale verification: PASS
+Final verification: PASS
+image_colour_conversion: PASS
+
+========== image_normalization ==========
+========== ORIGINAL IMAGE ==========
+Resolution: 800 x 701
+Channels: 1
+Minimum pixel value: 0.000000
+Maximum pixel value: 255.000000
+Bits per channel: 8
+
+========== NORMALIZED IMAGE ==========
+Resolution: 800 x 701
+Minimum pixel value: 0.000000
+Maximum pixel value: 1.000000
+Bits per channel: 32
+Normalized range verification: PASS
+
+========== SAMPLE PIXEL ==========
+Original pixel: 160
+Normalized pixel: 0.627451
+
+========== RESTORATION CHECK ==========
+Maximum pixel difference: 0.000000
+Output verification: PASS
+Final verification: PASS
+image_normalization: PASS
+
+========== FINAL SUMMARY ==========
+Total programs: 5
+Successful programs: 5
+Failed programs: 0
